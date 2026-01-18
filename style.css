@@ -1,0 +1,43 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+.calculator {
+    background-color: black;
+    padding: 20px;
+    user-select: none;
+    border-radius: 10px;
+}
+
+.calculator .keys button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.calculator .keys {
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+#display {
+    min-height: 100px;
+    min-width: 300px;
+    text-align: right;
+    outline: none;
+    padding-right: 4px;
+    padding-left: 4px;
+}
+
+
+
+
+
+
